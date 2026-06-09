@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💙 Nosso Amor 💙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#d8f0ff,#ffffff,#edf8ff);
+    color:#2f5d87;
+    overflow-x:hidden;
+}
+
+/* Corações */
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    animation:subir 10s linear infinite;
+    opacity:.7;
+    pointer-events:none;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* Cabeçalho */
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.1rem;
+}
+
+/* Cards */
+
+.glass{
+    width:90%;
+    max-width:900px;
+    margin:25px auto;
+
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    border-radius:30px;
+    padding:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.glass h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Carrossel */
+
+.carrossel{
+    max-width:450px;
+    margin:20px auto;
+    overflow:hidden;
+
+}
+
+.slide{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+
+    border-radius:25px;
+
+    border:8px solid white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    display:none;
+}
+.slide.active{
+    display:block;
+    animation:fade .8s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* Contador */
+
+.contador{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:white;
+    width:130px;
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.numero{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.texto{
+    margin-top:5px;
+}
+
+/* Música */
+
+audio{
+    width:100%;
+}
+
+/* Motivos */
+
+.motivos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.motivo{
+    background:white;
+    padding:15px;
+    border-radius:18px;
+    transition:.3s;
+    text-align:center;
+}
+
+.motivo:hover{
+    transform:translateY(-5px);
+}
+
+/* Rodapé */
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:1.2rem;
+    color:#4b7ba8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Feliz dia dos namorados</h1>
+   
+</header>
+
+<!-- FOTOS -->
+
+<section class="glass">
+
+    <h2> Os mais lindos </h2>
+
+    <div class="carrossel">
+
+        <!-- Troque pelas suas fotos -->
+
+        <img src="divos.jpeg" class="slide active">
+
+        <img src="lindos.jpeg" class="slide">
+
+    </div>
+
+</section>
+
+<!-- CONTADOR -->
+
+<section class="glass">
+
+    <h2>Contador de dias </h2>
+
+    <div class="contador">
+
+        <div class="box">
+            <div class="numero" id="dias">0</div>
+            <div class="texto">Dias</div>
+        </div>
+
+        <div class="box">
+            <div class="numero" id="horas">0</div>
+            <div class="texto">Horas</div>
+        </div>
+
+        <div class="box">
+            <div class="numero" id="minutos">0</div>
+            <div class="texto">Minutos</div>
+        </div>
+
+        <div class="box">
+            <div class="numero" id="segundos">0</div>
+            <div class="texto">Segundos</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MÚSICA -->
+
+<section class="glass">
+
+  
+
+    <!-- Troque pelo seu arquivo MP3 -->
+
+    <audio controls loop>
+        <source src="só-de-você.mp3" type="audio/mpeg">
+    </audio>
+
+</section>
+
+<!-- MOTIVOS -->
+
+<section class="glass">
+
+    <h2> Motivos Pelos Quais Eu Amo Você</h2>
+
+    <div class="motivos pelo quais eu amo você">
+
+        <div class="motivo">-Seu sorriso</div>
+        <div class="motivo">- Seu abraço</div>
+        <div class="motivo">- Seu carinho</div>
+        <div class="motivo"> -Seus  olhos</div>
+        <div class="motivo"> -Sua companhia</div>
+        <div class="motivo">- Seu coração</div>
+        <div class="motivo">- Seu senso de humor</div>
+        <div class="motivo">-Seu jeito cuiudo</div>
+        <div class="motivo">-Seu apoio</div>
+        <div class="motivo"> -Seu cuidado comigo</div>
+        <div class="motivo"> -Nossas conversas</div>
+        <div class="motivo">-Você me faz ser mmelhor</div>
+        <div class="motivo">-Seu companheirismo</div>
+        <div class="motivo">-Sua sinceridade</div>
+        <div class="motivo">-Você me entende</div>
+        <div class="motivo">- Você me inspira</div>
+        <div class="motivo"> -Você me faz feliz</div>
+        <div class="motivo"> -Porque você é você</div>
+
+    </div>
+
+</section>
+
+<footer>
+  De tos os caminhos que a vida já me proporcionou, você é o destino mais bonito que eu poderia ter!!
+</footer>
+
+<script>
+
+/* CORAÇÕES */
+
+setInterval(() => {
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "💙";
+
+    heart.classList.add("heart");
+
+    heart.style.left = Math.random()*100 + "vw";
+
+    heart.style.fontSize =
+    (Math.random()*20 + 15) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    },10000);
+
+},800);
+
+/* CARROSSEL */
+
+let atual = 0;
+
+const slides =
+document.querySelectorAll(".slide");
+
+setInterval(() => {
+
+    slides[atual].classList.remove("active");
+
+    atual++;
+
+    if(atual >= slides.length){
+        atual = 0;
+    }
+
+    slides[atual].classList.add("active");
+
+},3500);
+
+/* CONTADOR */
+
+const inicio =
+new Date("2025-03-13T00:00:00");
+
+function atualizarTempo(){
+
+    const agora = new Date();
+
+    const diff = agora - inicio;
+
+    const dias =
+    Math.floor(diff/86400000);
+
+    const horas =
+    Math.floor(
+    (diff%86400000)/3600000);
+
+    const minutos =
+    Math.floor(
+    (diff%3600000)/60000);
+
+    const segundos =
+    Math.floor(
+    (diff%60000)/1000);
+
+    document.getElementById("dias").innerText = dias;
+    document.getElementById("horas").innerText = horas;
+    document.getElementById("minutos").innerText = minutos;
+    document.getElementById("segundos").innerText = segundos;
+}
+
+setInterval(atualizarTempo,1000);
+
+atualizarTempo();
+
+</script>
+
+</body>
+</html>
